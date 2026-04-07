@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px;
+    background-color: #0b132b; 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+
+#produto {
+    background-color: #1c2541; 
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid #3a506b;
+    width: 100%;
+    max-width: 600px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+
+input {
+    width: 100%; 
+    max-width: 400px; 
+    display: block;
+    margin: 10px auto; 
+    padding: 10px;
+    border: 2px solid #5bc0be; 
+    border-radius: 8px;
+    background-color: #f0fdfa;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    color: #6fffe9; 
+    margin-top: 10px;
+}
+
+
+.botoes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 20px;
+}
+
+.grupo-botoes {
+    display: flex;          
+    flex-wrap: wrap;       
+    justify-content: center;
+    gap: 10px;            
+    margin-top: 20px;    
+    width: 100%;           
+}
+
+button {
+    flex: 1;               
+    min-width: 120px;      
+    max-width: 200px;      
+    padding: 10px;
+    cursor: pointer;
+    background-color: #003366; 
+    color: #00ffff;          
+    border: 1px solid #00ffff;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #00ffff;
+    color: #003366;
+}
+
+#listaProdutos, #listaHistorico 
+{
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+}
+}
